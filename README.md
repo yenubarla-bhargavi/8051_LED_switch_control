@@ -26,4 +26,7 @@ A push button switch connected to Port 1 Bit 0 (P1.0) is used to control an LED 
 • Embedded C
 • Keil uVision IDE
 
+## Project Demonstration Video
+https://youtu.be/Qxm9lbxtxpY?si=a8-578pu2lu04Sap
+
 This project helped strengthen my understanding of low-level hardware interfacing and bit-addressable port operations in embedded systems development.
